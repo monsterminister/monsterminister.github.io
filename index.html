@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martin Schenk – projects</title>
+<meta name="description" content="Small tools for the Mac by Martin Schenk (monsterminister).">
+<meta property="og:title" content="Martin Schenk – projects">
+<meta property="og:description" content="Small tools for the Mac.">
+<meta property="og:image" content="https://monsterminister.github.io/images/gklets-preview.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23231a5c'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial' font-size='26' font-weight='700' fill='%235ef2b5' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #0b1026;
+    --card: rgba(255, 255, 255, 0.05);
+    --card-hover: rgba(255, 255, 255, 0.08);
+    --line: rgba(255, 255, 255, 0.10);
+    --text: #eef0ff;
+    --muted: #a9afd6;
+    --accent: #5ef2b5;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+    background:
+      radial-gradient(1100px 480px at 12% -10%, rgba(34, 211, 238, 0.16), transparent 60%),
+      radial-gradient(900px 480px at 95% 0%, rgba(244, 114, 182, 0.14), transparent 60%),
+      linear-gradient(180deg, #0b1026 0%, #1a1548 50%, var(--bg) 100%) no-repeat;
+    background-color: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  img { max-width: 100%; height: auto; display: block; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 20px; width: 100%; }
+
+  header { padding: 80px 0 24px; }
+  .monogram {
+    width: 76px; height: 76px; border-radius: 22px; display: grid; place-items: center;
+    background: linear-gradient(135deg, #2b2370, #6d28d9 70%, #f472b6);
+    color: var(--accent); font-weight: 800; font-size: 28px; letter-spacing: 1px;
+    box-shadow: 0 16px 40px rgba(0,0,0,.4), inset 0 0 0 1px rgba(255,255,255,.15);
+    margin-bottom: 22px;
+  }
+  h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.1; margin: 0; letter-spacing: -0.02em; }
+  .handle { color: var(--muted); font-size: 18px; margin: 4px 0 16px; }
+  .about { color: var(--muted); font-size: 19px; max-width: 640px; margin: 0; }
+  .about strong { color: var(--text); font-weight: 600; }
+
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin: 56px 0 18px; font-weight: 600; }
+
+  .projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+  .project {
+    display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line);
+    border-radius: var(--radius); overflow: hidden; color: var(--text); transition: background .15s, transform .15s;
+  }
+  .project:hover { background: var(--card-hover); transform: translateY(-2px); text-decoration: none; }
+  .project .preview { aspect-ratio: 1200 / 466; object-fit: cover; width: 100%; border-bottom: 1px solid var(--line); }
+  .project .body { padding: 18px 20px 20px; display: flex; gap: 14px; align-items: flex-start; }
+  .project .icon { width: 48px; height: 48px; flex: none; }
+  .project h3 { margin: 0 0 4px; font-size: 19px; }
+  .project p { margin: 0 0 10px; color: var(--muted); font-size: 15.5px; }
+  .project .meta { font-size: 13.5px; color: var(--muted); }
+  .project .meta span { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; margin: 0 4px 4px 0; }
+  .soon { display: grid; place-items: center; border: 1px dashed var(--line); border-radius: var(--radius);
+          color: var(--muted); min-height: 160px; font-size: 15px; text-align: center; padding: 20px; }
+
+  footer { margin-top: auto; padding: 60px 0 40px; color: var(--muted); font-size: 14.5px; }
+  footer .row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 26px; }
+
+  @media (max-width: 600px) { header { padding-top: 48px; } }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="monogram" aria-hidden="true">MS</div>
+  <h1>Martin Schenk</h1>
+  <p class="handle">@monsterminister</p>
+  <p class="about">Teacher for maths and computer science in Austria, IT manager, small IT business – <strong>building small tools for the Mac.</strong></p>
+</header>
+
+<main class="wrap">
+  <h2>Projects</h2>
+  <div class="projects">
+
+    <!-- One card per project. To add a project, copy this <a class="project"> block,
+         change the links, texts and images (images/<name>.png and images/<name>-preview.jpg),
+         and put the new card first if it is the newest. -->
+    <a class="project" href="https://monsterminister.github.io/gklets/">
+      <img class="preview" src="images/gklets-preview.jpg" alt="Gklets: a big clock with date and weather on a Mac desktop" width="1200" height="466">
+      <div class="body">
+        <img class="icon" src="images/gklets.png" alt="" width="48" height="48">
+        <div>
+          <h3>Gklets</h3>
+          <p>Shell output on your Mac desktop – a lightweight, native successor to GeekTool.</p>
+          <div class="meta"><span>macOS</span><span>Swift</span><span>open source</span></div>
+        </div>
+      </div>
+    </a>
+
+    <div class="soon">More to come …</div>
+
+  </div>
+</main>
+
+<footer class="wrap">
+  <div class="row">
+    <div>© 2026 Martin Schenk</div>
+    <div><a href="https://github.com/monsterminister">github.com/monsterminister</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
